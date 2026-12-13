@@ -14,7 +14,7 @@
   <a href="https://ossies.in"><strong>ossies.in</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://docs.ossies.in">Documentation</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://status.ossies.in">Status</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://discord.gg/YOUR-INVITE">Discord</a>&nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://discord.gg/RsdTwyChQ">Discord</a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="mailto:support@ossies.in">Support</a>
 </p>
 
@@ -22,7 +22,7 @@
   <a href="https://ossies.in"><img alt="Platform" src="https://img.shields.io/badge/Platform-ossies.in-111111?style=flat-square&labelColor=1f2328" /></a>
   <a href="https://docs.ossies.in"><img alt="Docs" src="https://img.shields.io/badge/Docs-docs.ossies.in-111111?style=flat-square&labelColor=1f2328" /></a>
   <img alt="Stage" src="https://img.shields.io/badge/Stage-Founding_Beta-111111?style=flat-square&labelColor=1f2328" />
-  <a href="https://discord.gg/YOUR-INVITE"><img alt="Discord" src="https://img.shields.io/badge/Community-Discord-111111?style=flat-square&labelColor=1f2328" /></a>
+  <a href="https://discord.gg/RsdTwyChQ"><img alt="Discord" src="https://img.shields.io/badge/Community-Discord-111111?style=flat-square&labelColor=1f2328" /></a>
 </p>
 
 </div>
@@ -36,7 +36,7 @@ Open source has abundant code and willing builders, but broken discovery. Mainta
 **OSSIES** ([ossies.in](https://ossies.in)) solves this through structured role matching, transparent repository health signals, and proof-of-work reputation backed strictly by shipped contributions.
 
 > [!NOTE]
-> **Founding Beta:** OSSIES is currently onboarding seed maintainers and contributors ahead of `v1.0`. Visit [ossies.in](https://ossies.in) to get started.
+> **Founding Beta:** OSSIES is currently onboarding seed maintainers and contributors ahead of `v1.0`. Visit the [OSSIES validation site](https://validation.ossies.in/) to explore the idea and share feedback.
 
 ---
 
@@ -76,7 +76,7 @@ From time to time, we publish selected public repositories here such as companio
 | **Platform** | [ossies.in](https://ossies.in) |
 | **Help Center & Docs** | [docs.ossies.in](https://docs.ossies.in) |
 | **System Status** | [status.ossies.in](https://status.ossies.in) |
-| **Community** | [Join Discord](https://discord.gg/YOUR-INVITE) |
+| **Community** | [Join Discord](https://discord.gg/RsdTwyChQ) |
 | **General Support** | [support@ossies.in](mailto:support@ossies.in) |
 | **Security Disclosures** | [security@ossies.in](mailto:security@ossies.in) |
 
