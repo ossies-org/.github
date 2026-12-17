@@ -8,7 +8,7 @@
 
 <br />
 
-### OSSIES matches open-source maintainers with vetted contributors and turns shipped work into verifiable reputation.
+### Ossies matches open-source maintainers with vetted contributors and turns shipped work into verifiable reputation.
 
 <p>
   <a href="https://ossies.in"><strong>ossies.in</strong></a>&nbsp;&nbsp;·&nbsp;&nbsp;
